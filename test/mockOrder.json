@@ -1,0 +1,31 @@
+{
+  "merchant_api_key": "PLACEHOLDER_API_KEY",
+  "purchase_order": "",
+  "currency": "EUR",
+  "item_details": [
+    {
+      "item_reference": "test-scrapbook-001",
+      "offering_id": "PLACEHOLDER_OFFERING_ID",
+      "quantity": 1,
+      "file_details": {
+        "content_url": "PLACEHOLDER_PDF_URL",
+        "content_width": 21,
+        "content_height": 21,
+        "number_of_pages": 24
+      }
+    }
+  ],
+  "address_details": {
+    "email_address": "test@example.com",
+    "shipping_address": {
+      "first_name": "Test",
+      "last_name": "User",
+      "address_line_1": "123 Test Street",
+      "address_line_2": "",
+      "zip_code": "12345",
+      "city": "Test City",
+      "state": "CA",
+      "country_code": "US"
+    }
+  }
+}
