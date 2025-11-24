@@ -11,9 +11,10 @@ import json
 import requests
 
 # Configuration
-API_BASE = "https://private-anon-85e9819fa6-peechoapiv3.apiary-mock.com/rest/v3"
+# API_BASE = "https://private-anon-85e9819fa6-peechoapiv3.apiary-mock.com/rest/v3"
 # API_BASE = "https://test.www.peecho.com/rest/v3"
-TEMPLATE_FILE = "mockOrder.json"
+API_BASE = "https://test.www.peecho.com/rest/v2"
+TEMPLATE_FILE = "test/mockOrder.json"
 
 
 class PeechoAPI:
@@ -42,7 +43,7 @@ class PeechoAPI:
 
         # Log request details
         print("=== REQUEST DETAILS ===")
-        print(f"URL: {self.base_url}/order")
+        print(f"URL: {self.base_url}/order/")
         print("Method: POST")
         print("Content-Type: application/json")
         print()
@@ -54,7 +55,7 @@ class PeechoAPI:
         print("=== SENDING REQUEST ===")
         try:
             response = requests.post(
-                f"{self.base_url}/order",
+                f"{self.base_url}/order/",
                 json=order_data,
                 headers={"Content-Type": "application/json"}
             )

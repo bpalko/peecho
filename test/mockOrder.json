@@ -1,31 +1,46 @@
 {
+  "quantity": 1,
   "merchant_api_key": "PLACEHOLDER_API_KEY",
-  "purchase_order": "",
+  "offering_id": "PLACEHOLDER_OFFERING_ID",
   "currency": "EUR",
-  "item_details": [
-    {
-      "item_reference": "test-scrapbook-001",
-      "offering_id": "PLACEHOLDER_OFFERING_ID",
-      "quantity": 1,
-      "file_details": {
-        "content_url": "PLACEHOLDER_PDF_URL",
-        "content_width": 21,
-        "content_height": 21,
-        "number_of_pages": 24
+  "locale": "en_EN",
+  "file_details": {
+    "content_url": "PLACEHOLDER_PDF_URL",
+    "spine_details": {
+      "dynamic_spine_details": {
+        "text_font": "Arial",
+        "text_size": 12,
+        "text_colour": "red",
+        "background_colour": "blue",
+        "text_center": "Photo book",
+        "text_bottom": "2019",
+        "text_top": "Barcelona"
       }
-    }
-  ],
+    },
+    "content_width": 210.0,
+    "content_height": 297.0,
+    "number_of_pages": 200
+  },
   "address_details": {
-    "email_address": "test@example.com",
+    "email_address": "customer@gmail.com",
     "shipping_address": {
-      "first_name": "Test",
-      "last_name": "User",
-      "address_line_1": "123 Test Street",
-      "address_line_2": "",
-      "zip_code": "12345",
-      "city": "Test City",
-      "state": "CA",
-      "country_code": "US"
+      "first_name": "John",
+      "last_name": "Doe",
+      "phone_number": "123456789",
+      "address_line_1": "Print road 22",
+      "address_line_2": "AFI Business center",
+      "zip_code": "102234",
+      "city": "New York",
+      "state": "New York",
+      "country_code": "USA"
+    },
+    "billing_address": {
+      "first_name": "John",
+      "last_name": "Doe",
+      "address_line_1": "Home address 4",
+      "zip_code": "1022 KK",
+      "city": "Amsterdam",
+      "country_code": "NL"
     }
   }
 }
